@@ -13,9 +13,6 @@ Querétaro, México
   <a href="mailto:jjramos.barrios@gmail.com">
     <img src="https://img.shields.io/badge/Correo-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
   </a>
-  <a href="https://github.com/jorge-ramos-barrios" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
 
 </div>
