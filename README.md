@@ -54,7 +54,7 @@ Profesional en operaciones de monitoreo continuo 24/7 y seguridad electrónica, 
 **En formación (TI / Infraestructura)**  
 ![Linux](https://img.shields.io/badge/Linux_(Terminal)-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Redes TCP/IP](https://img.shields.io/badge/Redes_TCP%2FIP_%7C_DNS-334155?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python_(Pr%C3%B3ximamente)-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
