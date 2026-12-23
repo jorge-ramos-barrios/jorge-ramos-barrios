@@ -21,7 +21,7 @@ Querétaro, México
 
 ## Sobre mí
 
-Profesional en operaciones de monitoreo continuo 24/7 y seguridad electrónica, enfocado en la detección temprana de incidentes, continuidad operativa y estandarización de procesos. Desarrollo herramientas internas de automatización para optimizar flujos de trabajo y reducir errores manuales, mientras fortalezco mi perfil técnico hacia infraestructura TI, operaciones NOC y DevOps.
+Profesional en operaciones de monitoreo continuo 24/7 y seguridad electrónica, enfocado en la detección temprana de incidentes, continuidad operativa y estandarización de procesos. Desarrollo herramientas internas de automatización y diseño utilidades orientadas a operaciones de red para optimizar flujos de trabajo y reducir errores manuales, mientras fortalezco mi perfil técnico hacia infraestructura TI, operaciones NOC y DevOps.
 
 ## En formación
 
@@ -33,6 +33,7 @@ Profesional en operaciones de monitoreo continuo 24/7 y seguridad electrónica, 
 | Proyecto | Descripción | Enlace |
 | :--- | :--- | :--- |
 | **ShiftOps VBA Suite** | Suite modular en Excel VBA orientada a centros de monitoreo 24/7, con interfaz oscura GDI+, UserForms 100% por código, persistencia híbrida (XML, Registro de Windows y WMI), respaldos automáticos y panel de auditoría. | [Repositorio](https://github.com/jorge-ramos-barrios/shiftops-vba-suite) |
+| **Pocket-NOC** | Utilidad Android de monitoreo de disponibilidad y latencia (TCP/HTTP/HTTPS) con escáner LAN, puertos, SSL y WoL (Kotlin, Compose y GitHub Actions). Desarrollada con apoyo de IA bajo mi especificación, dirección y validación funcional. | [Repositorio](https://github.com/jorge-ramos-barrios/Pocket-NOC) |
 
 ## Stack y tecnologías
 
@@ -46,6 +47,7 @@ Profesional en operaciones de monitoreo continuo 24/7 y seguridad electrónica, 
 **Herramientas y entornos**  
 ![Git](https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitHub Codespaces](https://img.shields.io/badge/Codespaces-24292F?style=for-the-badge&logo=github&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-1D6F42?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-036C70?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
